@@ -12,6 +12,7 @@ Azure Functions v4 の .NET isolated worker で動作する .NET 10 API です�
 ## ローカル実行
 
 ```powershell
+cd src/BinaryToBase64Api
 dotnet restore
 dotnet build
 func start
